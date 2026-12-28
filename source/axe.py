@@ -7,7 +7,7 @@ import bpy, math
 NAME = 'Broad hatchet'; SMALL = dict(Eye_length=.03, Eye_width=.014, Eye_point=.3)
 # type: (ready-made head, its settings, ready-made handle, its settings). The settings repeat the ready-made ones, and build.py stops if they differ
 TYPES = {
-    'Broad hatchet': ('Broad hatchet 150', dict(Seed=5, Length=.15, Edge_width=.13, Body_height=.05, Beard=.2, Edge_curve=.008, Flare=1.2, Cheeks=2., Flat_side=1., Poll_length=.02, Poll_thickness=.022, Wall=.005, Bevel=.017, Bevel_thickness=.006, **SMALL), 'Hatchet handle 360', dict(Seed=4, Length=.36, Grip_width=.031, Grip_thickness=.022, Eye_depth=.05, Shoulder=.05, Swell=.35, Swell_length=.045, **SMALL)),
+    'Broad hatchet': ('Broad hatchet 150', dict(Seed=5, Length=.15, Edge_width=.13, Body_height=.05, Beard=.2, Edge_curve=.008, Flare=1.2, Cheeks=2., Flat_side=1., Poll_length=.02, Poll_thickness=.022, Wall=.005, Bevel=.017, Bevel_thickness=.006, Corner_radius=.004, Corner_bevel=.7, Back_rounding=.002, Blade_corners=.005, Crown=.3, **SMALL), 'Hatchet handle 360', dict(Seed=4, Length=.36, Grip_width=.031, Grip_thickness=.022, Eye_depth=.05, Shoulder=.05, Swell=.35, Swell_length=.045, **SMALL)),
 }
 
 
